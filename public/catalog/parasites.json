@@ -1,0 +1,23 @@
+[
+  {
+    "id": "plasmodium-falciparum",
+    "name": "Plasmodium falciparum",
+    "synonyms": ["P. falciparum", "malaria parasite"],
+    "tags": ["malaria", "heme", "DHFR"],
+    "kind": "parasite"
+  },
+  {
+    "id": "trypanosoma-cruzi",
+    "name": "Trypanosoma cruzi",
+    "synonyms": ["T. cruzi", "Chagas parasite"],
+    "tags": ["Chagas", "cruzain", "kinetoplastid"],
+    "kind": "parasite"
+  },
+  {
+    "id": "leishmania-donovani",
+    "name": "Leishmania donovani",
+    "synonyms": ["L. donovani", "visceral leishmaniasis parasite"],
+    "tags": ["leishmaniasis", "trypanothione", "kinetoplastid"],
+    "kind": "parasite"
+  }
+]

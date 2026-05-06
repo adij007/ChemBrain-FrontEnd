@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sars-cov-2",
+    "name": "SARS-CoV-2",
+    "synonyms": ["COVID-19 virus", "2019-nCoV"],
+    "tags": ["coronavirus", "Mpro", "spike"],
+    "kind": "virus"
+  },
+  {
+    "id": "influenza-a",
+    "name": "Influenza A virus",
+    "synonyms": ["IAV", "flu A"],
+    "tags": ["neuraminidase", "hemagglutinin", "RNA"],
+    "kind": "virus"
+  },
+  {
+    "id": "ebola-virus",
+    "name": "Ebola virus",
+    "synonyms": ["EBOV", "Zaire ebolavirus"],
+    "tags": ["filovirus", "VP35", "glycoprotein"],
+    "kind": "virus"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "alzheimers-disease",
+    "name": "Alzheimer's disease",
+    "synonyms": ["AD", "Alzheimer disease", "senile dementia"],
+    "tags": ["neurodegeneration", "amyloid", "tau"],
+    "kind": "disease"
+  },
+  {
+    "id": "triple-negative-breast-cancer",
+    "name": "Triple-negative breast cancer",
+    "synonyms": ["TNBC", "basal-like breast cancer"],
+    "tags": ["oncology", "BRCA", "EGFR"],
+    "kind": "disease"
+  },
+  {
+    "id": "idiopathic-pulmonary-fibrosis",
+    "name": "Idiopathic pulmonary fibrosis",
+    "synonyms": ["IPF", "pulmonary fibrosis"],
+    "tags": ["fibrosis", "lung", "TGF-beta"],
+    "kind": "disease"
+  },
+  {
+    "id": "type-2-diabetes",
+    "name": "Type 2 diabetes mellitus",
+    "synonyms": ["T2D", "T2DM", "adult-onset diabetes"],
+    "tags": ["metabolic", "insulin", "GLP-1"],
+    "kind": "disease"
+  }
+]

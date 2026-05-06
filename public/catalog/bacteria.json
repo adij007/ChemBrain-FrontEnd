@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mycobacterium-tuberculosis",
+    "name": "Mycobacterium tuberculosis",
+    "synonyms": ["M. tuberculosis", "TB bacillus"],
+    "tags": ["tuberculosis", "InhA", "cell wall"],
+    "kind": "bacteria"
+  },
+  {
+    "id": "staphylococcus-aureus",
+    "name": "Staphylococcus aureus",
+    "synonyms": ["S. aureus", "MRSA"],
+    "tags": ["Gram-positive", "PBP2a", "biofilm"],
+    "kind": "bacteria"
+  },
+  {
+    "id": "pseudomonas-aeruginosa",
+    "name": "Pseudomonas aeruginosa",
+    "synonyms": ["P. aeruginosa"],
+    "tags": ["Gram-negative", "efflux", "biofilm"],
+    "kind": "bacteria"
+  }
+]
